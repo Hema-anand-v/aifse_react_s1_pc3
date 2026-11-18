@@ -1,5 +1,3 @@
-import React from 'react';
-
 function NoteCard() {
   const task = {
     priority: 'Medium',

@@ -1,23 +1,26 @@
 # Exercise 1: Build a KeepNote Task Page
 
-**Sprint:** S1 — Write Your First Component Using React JSX  
-**SCVHS Mode:** Mode 1 — Hand-First + Validate AI
-
-# What This Practice Is About
+## Problem Statement
 
 KeepNote is a simple task-management application.
 
-Build a React version of the KeepNote task page shown in the provided reference screenshot.
+Create a React application that displays a KeepNote page using React functional components.
 
-The page should be created using separate React functional components and assembled into a single page through the `App` component.
+The KeepNote Reference Screenshot is provided as a learning aid to help you understand the expected page layout and appearance.
 
----
+The page should be built using separate React functional components and assembled through the `App` component.
 
-# Given Data
+The page should contain the following elements:
 
-Use the provided **KeepNote reference screenshot** as the visual reference for the page.
+**Header**
+- Display the application name: KeepNote.
 
-Use the following task information for the task card:
+**Page Heading**
+- Display: Checklist Chronicles: Conquering Tasks One Tick at a Time
+
+**Note Card**
+
+Display one note card with the following information:
 
 - **Priority:** Medium
 - **Task:** Group Project Discussion
@@ -25,33 +28,71 @@ Use the following task information for the task card:
 - **Category:** Project
 - **Status:** yet-to-start
 
-The page contains one task card for this practice.
+The note card should include a yellow circular indicator representing the Medium priority. Do not display the priority value as text.
+
+**Footer**
+- Display: © 2026 KeepNote. All rights reserved.
+- Display Facebook, Instagram, and LinkedIn icons.
 
 ---
 
-# Writing Your Spec
+## Writing Your Spec
 
-You write the spec yourself using any AI tool.
+Complete this exercise using **SCVHS Mode 1 — Hand-First + Validate AI**.
 
-Before using any AI tool, your spec must include the points below. Add each one as its own **Constraint** or **Acceptance Criterion**, in your own words.
+Write the specification yourself using any AI tool.
 
-## Constraints your spec must include
+Before using any AI tool, your specification must include the following requirements. Add each one as a separate Constraint or Acceptance Criterion, using your own words.
 
-- Create separate functional components for **Header**, **NoteCard**, and **Footer**, and compose them through `App`.
-- Keep the given task information directly in the `NoteCard` component.
-- Use Tailwind CSS utility classes for styling, with Tailwind CSS loaded through the CDN in the HTML file.
-- Use `className`, not `class`, for Tailwind CSS classes in JSX.
-- Use the JSX inline style object syntax `style={{ ... }}` for the task priority indicator.
-- Each functional component must return a single root JSX element.
-- Use the task content and visual elements shown in the reference screenshot without adding functionality beyond the requirements of this exercise.
+### What to Build
 
-## Acceptance criteria your spec must include
+Your specification must identify and describe these React components:
 
-- The **KeepNote** name is displayed in the header as shown in the reference screenshot.
-- The page heading **“Checklist Chronicles: Conquering Tasks One Tick at a Time”** is displayed.
-- One task card is displayed with the specified task title, description, category, priority, and status.
-- The task card's priority indicator is displayed with the visual treatment shown in the reference screenshot.
-- The page uses the colors and overall visual appearance shown in the reference screenshot.
-- The Header, NoteCard, and Footer are displayed together as the complete KeepNote page.
-- The footer displays the copyright text and social-media icons shown in the reference screenshot.
-- The complete page renders successfully in the browser without console errors.
+| Component | Purpose |
+|---|---|
+| `Header` | Displays the KeepNote application name. |
+| `NoteCard` | Displays the page heading and the given task information. |
+| `Footer` | Displays the copyright information and social media icons. |
+| `App` | Combines the Header, NoteCard, and Footer into the complete page. |
+
+### Constraints
+
+Your specification must include the following constraints:
+
+1. Use separate React functional components for `Header`, `NoteCard`, and `Footer`, and compose them through `App`.
+2. Define the given task information directly inside the `NoteCard` component.
+3. Use Tailwind CSS utility classes for styling. Apply the classes using JSX syntax (`className`).
+4. Keep the implementation static and limited to the requirements of this exercise.
+
+### Acceptance Criteria
+
+Your specification must include the following acceptance criteria:
+
+1. The page displays the required heading and one note card with the specified task information.
+2. The note card displays a yellow circular priority indicator.
+3. The complete page displays the KeepNote header and footer with the specified copyright information and Facebook, Instagram, and LinkedIn icons.
+
+**Note:** You may include additional Constraints or Acceptance Criteria if they are relevant to the exercise requirements.
+
+### Reference Files
+
+Use the following resources while completing the exercise:
+
+- **Template Spec File:** [Template Spec File](https://github.com/niit-afls/scvhs_learner_pack/blob/main/templates/Spec_SX_Sprint-Name.md)
+- **Template AI Decision Log:** [Template AI Decision Log](https://github.com/niit-afls/scvhs_learner_pack/blob/main/templates/Decision_Log_SX_Sprint-Name_vx.md)
+
+Follow the AI-assisted workflow when creating, reviewing, and validating your implementation.
+
+---
+
+## Evaluation Criteria
+
+The exercise will be evaluated based on the following:
+
+1. Specification: The specification identifies the required React components and includes the Constraints and Acceptance Criteria specified in this README.
+2. AI Decision Log: The Decision Log records whether the implementation follows the specification, identifies any important issues, and includes a brief Summary and Reflection.
+3. React Implementation: The application uses the required functional components and displays the specified page content
+4. Do not require exact screenshot matching. The reference screenshot is only a learning aid.
+
+
+Additional relevant requirements in the student's specification should be accepted and rewarded, provided they do not contradict the exercise requirements.
